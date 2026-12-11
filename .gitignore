@@ -1,0 +1,6 @@
+.env
+*.db
+msal-*.json
+__pycache__/
+.venv/
+.pytest_cache/

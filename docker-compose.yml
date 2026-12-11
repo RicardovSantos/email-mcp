@@ -1,0 +1,11 @@
+services:
+  email-mcp:
+    build: .
+    env_file: .env          # copie .env.example para .env e preencha
+    ports:
+      - "127.0.0.1:8000:8000"   # só local; para expor, use proxy reverso com HTTPS
+    volumes:
+      - dados:/data         # SQLite e tokens do Outlook (arquivos com permissão 600)
+    restart: unless-stopped
+volumes:
+  dados:
