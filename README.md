@@ -20,6 +20,12 @@ Cliente MCP ──(MCP)──> email-mcp ──┬──> Gmail / IMAP genérico
 
 > **Atenção:** este servidor lê sua caixa de entrada e pode enviar e-mails em seu nome. E-mail é a porta de entrada mais comum de *prompt injection*. Leia o [SECURITY.md](SECURITY.md) antes de ligar.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Meus e-mails ficam espalhados em várias contas, e eu queria enviar pelo domínio da empresa sem abrir cada caixa. | Leitura unificada com uma referência curta por e-mail, envio pelo domínio com prévia e confirmação, e apagar que só manda para a Lixeira, em lote que dá para restaurar. |
+
 ## Ferramentas
 
 | Grupo | Ferramenta | O que faz |
